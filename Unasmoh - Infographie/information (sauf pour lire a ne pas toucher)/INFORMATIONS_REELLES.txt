@@ -1,0 +1,53 @@
+================================================================================
+  UNASMOH - STEPHANIE BEAUTY
+  Informations réelles à utiliser pour corriger le projet VectorCraft
+================================================================================
+
+Ces informations remplacent les données de démonstration (adresse Paris,
+numéro français, email fictif, stephaniebeauty.fr, promotion mars 2026).
+
+--------------------------------------------------------------------------------
+1. CREATEURS DU PROJET
+--------------------------------------------------------------------------------
+
+Createur 1 : Jean Aristhene Sainvilus
+   Telephone : +509 48 10 8650
+
+Createur 2 : Stephanie Vladimir Antoine
+   Telephone : +509 35 67 2037
+
+--------------------------------------------------------------------------------
+2. CONTACTS ET ADRESSE
+--------------------------------------------------------------------------------
+
+Site web : stephaniebeauty.ht
+
+Email : beauty.Stephandvladimir@gmail.com
+
+Adresse : #26, Impasse La Paix, Rue Perchotte, Puits Blain (Delmas 75)
+
+--------------------------------------------------------------------------------
+3. PROMOTION
+--------------------------------------------------------------------------------
+
+Date : du 20 au 23 Decembre 2026
+
+--------------------------------------------------------------------------------
+4. OU MODIFIER CES INFORMATIONS DANS VECTORCRAFT
+--------------------------------------------------------------------------------
+
+Le fichier a ouvrir est :
+  UNASMOH-Stephanie-Beauty-Identite-Visuelle.vectorcraft
+
+Etapes dans VectorCraft :
+  1. Ouvrez le fichier .vectorcraft ci-dessus (Fichier > Ouvrir).
+  2. Utilisez l'outil Texte (T) pour selectionner chaque bloc de texte
+     contenant une fausse information.
+  3. Remplacez par les vraies informations listees ci-dessus.
+  4. Si un texte est verrouille, ouvrez le panneau Calques et decochez le
+     cadenas du calque concerne.
+  5. Une fois les modifications terminees, exportez de nouveau (PDF et/ou PNG).
+
+--------------------------------------------------------------------------------
+FIN DU DOCUMENT
+================================================================================
